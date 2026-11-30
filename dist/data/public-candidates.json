@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T23:38:29.608Z",
+  "generatedAt": "2026-11-30T00:06:25.392Z",
   "note": "Instagram/Threads public no-login candidates without reliable engagement metrics. Not merged into ranking data.",
   "instagram": [],
   "threads": [
@@ -14,6 +14,12 @@
       "acct": "maxi_more__",
       "id": "DO5ve1Uk6zF",
       "link": "https://www.threads.com/@maxi_more__/post/DO5ve1Uk6zF",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "maxi_more__",
+      "id": "DgUAekmoDKB",
+      "link": "https://www.threads.com/@maxi_more__/post/DgUAekmoDKB",
       "reason": "public-page-without-views"
     },
     {
@@ -32,12 +38,6 @@
       "acct": "maxi_more__",
       "id": "DgM1OUeE91g",
       "link": "https://www.threads.com/@maxi_more__/post/DgM1OUeE91g",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "maxi_more__",
-      "id": "DgHm-N9oDxT",
-      "link": "https://www.threads.com/@maxi_more__/post/DgHm-N9oDxT",
       "reason": "public-page-without-views"
     },
     {
@@ -90,6 +90,18 @@
     },
     {
       "acct": "iero._.cider",
+      "id": "DgV_s-5kz-D",
+      "link": "https://www.threads.com/@iero._.cider/post/DgV_s-5kz-D",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "iero._.cider",
+      "id": "DgV_vXAk7Ng",
+      "link": "https://www.threads.com/@iero._.cider/post/DgV_vXAk7Ng",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "iero._.cider",
       "id": "DgRS-UBk-Yc",
       "link": "https://www.threads.com/@iero._.cider/post/DgRS-UBk-Yc",
       "reason": "public-page-without-views"
@@ -122,18 +134,6 @@
       "acct": "iero._.cider",
       "id": "DgQNwRhk7T4",
       "link": "https://www.threads.com/@iero._.cider/post/DgQNwRhk7T4",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "iero._.cider",
-      "id": "DgJrybAExra",
-      "link": "https://www.threads.com/@iero._.cider/post/DgJrybAExra",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "iero._.cider",
-      "id": "DgJr2nrE3Kd",
-      "link": "https://www.threads.com/@iero._.cider/post/DgJr2nrE3Kd",
       "reason": "public-page-without-views"
     },
     {
