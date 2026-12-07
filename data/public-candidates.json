@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T00:00:00.971Z",
+  "generatedAt": "2026-12-07T00:10:26.255Z",
   "note": "Instagram/Threads public no-login candidates without reliable engagement metrics. Not merged into ranking data.",
   "instagram": [],
   "threads": [
@@ -84,6 +84,18 @@
     },
     {
       "acct": "iero._.cider",
+      "id": "Dgmf7nDk_kP",
+      "link": "https://www.threads.com/@iero._.cider/post/Dgmf7nDk_kP",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "iero._.cider",
+      "id": "DgmgBNNk_AM",
+      "link": "https://www.threads.com/@iero._.cider/post/DgmgBNNk_AM",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "iero._.cider",
       "id": "DgbkjbGEwar",
       "link": "https://www.threads.com/@iero._.cider/post/DgbkjbGEwar",
       "reason": "public-page-without-views"
@@ -116,18 +128,6 @@
       "acct": "iero._.cider",
       "id": "DgJr2nrE3Kd",
       "link": "https://www.threads.com/@iero._.cider/post/DgJr2nrE3Kd",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "iero._.cider",
-      "id": "DgIU2JOk1Hn",
-      "link": "https://www.threads.com/@iero._.cider/post/DgIU2JOk1Hn",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "iero._.cider",
-      "id": "DgIU8KvEz-W",
-      "link": "https://www.threads.com/@iero._.cider/post/DgIU8KvEz-W",
       "reason": "public-page-without-views"
     },
     {
