@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:10:26.255Z",
+  "generatedAt": "2026-12-08T06:06:22.143Z",
   "note": "Instagram/Threads public no-login candidates without reliable engagement metrics. Not merged into ranking data.",
   "instagram": [],
   "threads": [
@@ -36,6 +36,30 @@
     },
     {
       "acct": "orion_on82",
+      "id": "Dgqps1vkrfU",
+      "link": "https://www.threads.com/@orion_on82/post/Dgqps1vkrfU",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
+      "id": "Dgqp_XHEm5G",
+      "link": "https://www.threads.com/@orion_on82/post/Dgqp_XHEm5G",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
+      "id": "DgpbHeVEbe4",
+      "link": "https://www.threads.com/@orion_on82/post/DgpbHeVEbe4",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
+      "id": "DgpbK-EkR5a",
+      "link": "https://www.threads.com/@orion_on82/post/DgpbK-EkR5a",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
       "id": "DgjczFuESuf",
       "link": "https://www.threads.com/@orion_on82/post/DgjczFuESuf",
       "reason": "public-page-without-views"
@@ -56,30 +80,6 @@
       "acct": "orion_on82",
       "id": "DgjNoZ4EUoF",
       "link": "https://www.threads.com/@orion_on82/post/DgjNoZ4EUoF",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "DggUMiJkrjy",
-      "link": "https://www.threads.com/@orion_on82/post/DggUMiJkrjy",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "DggUTIXkhF-",
-      "link": "https://www.threads.com/@orion_on82/post/DggUTIXkhF-",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "Dge5USrEdIC",
-      "link": "https://www.threads.com/@orion_on82/post/Dge5USrEdIC",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "Dge5ZAakQ74",
-      "link": "https://www.threads.com/@orion_on82/post/Dge5ZAakQ74",
       "reason": "public-page-without-views"
     },
     {
