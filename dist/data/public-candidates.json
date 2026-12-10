@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T03:42:49.529Z",
+  "generatedAt": "2026-12-10T07:35:44.789Z",
   "note": "Instagram/Threads public no-login candidates without reliable engagement metrics. Not merged into ranking data.",
   "instagram": [],
   "threads": [
@@ -32,6 +32,18 @@
       "acct": "maxi_more__",
       "id": "Dge4AsNgJ7p",
       "link": "https://www.threads.com/@maxi_more__/post/Dge4AsNgJ7p",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
+      "id": "DguVbuFkdP9",
+      "link": "https://www.threads.com/@orion_on82/post/DguVbuFkdP9",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
+      "id": "DguVh23ESge",
+      "link": "https://www.threads.com/@orion_on82/post/DguVh23ESge",
       "reason": "public-page-without-views"
     },
     {
@@ -68,18 +80,6 @@
       "acct": "orion_on82",
       "id": "DgpbK-EkR5a",
       "link": "https://www.threads.com/@orion_on82/post/DgpbK-EkR5a",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "DgjczFuESuf",
-      "link": "https://www.threads.com/@orion_on82/post/DgjczFuESuf",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "Dgjc2WakTC7",
-      "link": "https://www.threads.com/@orion_on82/post/Dgjc2WakTC7",
       "reason": "public-page-without-views"
     },
     {
