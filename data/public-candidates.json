@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:28:44.578Z",
+  "generatedAt": "2026-12-13T07:31:02.118Z",
   "note": "Instagram/Threads public no-login candidates without reliable engagement metrics. Not merged into ranking data.",
   "instagram": [],
   "threads": [
@@ -24,14 +24,20 @@
     },
     {
       "acct": "maxi_more__",
-      "id": "Dgytrypl30J",
-      "link": "https://www.threads.com/@maxi_more__/post/Dgytrypl30J",
+      "id": "Dg4M0Y4gOJK",
+      "link": "https://www.threads.com/@maxi_more__/post/Dg4M0Y4gOJK",
       "reason": "public-page-without-views"
     },
     {
       "acct": "maxi_more__",
       "id": "Dgry9tCoLR3",
       "link": "https://www.threads.com/@maxi_more__/post/Dgry9tCoLR3",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "maxi_more__",
+      "id": "DgjQLRqoLC-",
+      "link": "https://www.threads.com/@maxi_more__/post/DgjQLRqoLC-",
       "reason": "public-page-without-views"
     },
     {
