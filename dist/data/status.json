@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-13T07:31:02.082Z:1fb92059d70c",
-  "generatedAt": "2026-12-13T07:31:02.082Z",
+  "version": "2026-12-14T07:47:36.148Z:cbe285f63c03",
+  "generatedAt": "2026-12-14T07:47:36.148Z",
   "sourceUrl": "direct:no-login",
   "counts": {
-    "youtube": 2246,
+    "youtube": 2231,
     "threads": 215,
     "instagram": 1317
   },
@@ -27,10 +27,10 @@
   "collector": {
     "ok": true,
     "mode": "direct-no-login",
-    "startedAt": "2026-12-13T07:30:50.731Z",
+    "startedAt": "2026-12-14T07:47:23.844Z",
     "source": "youtube public no-login plus optional instagram/threads public-data providers with traffic-quality gates",
     "before": {
-      "youtube": 2266,
+      "youtube": 2246,
       "threads": 215,
       "instagram": 1317
     },
@@ -41,18 +41,12 @@
       "minMultiplier": 2
     },
     "pruned": {
-      "youtube": 20,
+      "youtube": 15,
       "instagram": 0,
       "threads": 0
     },
     "youtube": {
       "queries": [
-        {
-          "query": "다이소 추천 쇼츠",
-          "found": 12,
-          "channels": 12,
-          "mode": "search-channel-rss"
-        },
         {
           "query": "살림템 추천 쇼츠",
           "found": 12,
@@ -60,9 +54,21 @@
           "mode": "search-channel-rss"
         },
         {
+          "query": "다이소 추천 쇼츠",
+          "found": 12,
+          "channels": 12,
+          "mode": "search-channel-rss"
+        },
+        {
           "query": "한국 쇼츠 쇼핑 추천",
           "found": 12,
-          "channels": 11,
+          "channels": 12,
+          "mode": "search-channel-rss"
+        },
+        {
+          "query": "먹거리 추천 쇼츠",
+          "found": 12,
+          "channels": 0,
           "mode": "search-channel-rss"
         },
         {
@@ -73,12 +79,6 @@
         },
         {
           "query": "간식 추천 쇼츠",
-          "found": 12,
-          "channels": 12,
-          "mode": "search-channel-rss"
-        },
-        {
-          "query": "먹거리 추천 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
@@ -98,17 +98,17 @@
         {
           "query": "패션 잡화 추천 쇼츠",
           "found": 12,
-          "channels": 0,
-          "mode": "search-channel-rss"
-        },
-        {
-          "query": "문구 취미 추천 쇼츠",
-          "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
         },
         {
           "query": "전자기기 추천 쇼츠",
+          "found": 12,
+          "channels": 12,
+          "mode": "search-channel-rss"
+        },
+        {
+          "query": "문구 취미 추천 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
@@ -138,7 +138,7 @@
           "mode": "search-channel-rss"
         },
         {
-          "query": "올리브영 추천템 쇼츠",
+          "query": "내돈내산 추천템 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
@@ -150,7 +150,7 @@
           "mode": "search-channel-rss"
         },
         {
-          "query": "내돈내산 추천템 쇼츠",
+          "query": "청소 꿀템 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
@@ -162,7 +162,7 @@
           "mode": "search-channel-rss"
         },
         {
-          "query": "청소 꿀템 쇼츠",
+          "query": "올리브영 추천템 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
@@ -184,11 +184,21 @@
       "errors": [],
       "rss": {
         "channelsFound": 80,
-        "feedsChecked": 0,
+        "feedsChecked": 3,
         "feedErrors": [
           {
-            "channel": "다이소",
-            "channelId": "UChz7dY8O1jTD8bXGJ8JgXEA",
+            "channel": "꼼수살림",
+            "channelId": "UCj3LfARKs2hmDuIHhPYIO2A",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "두배로꿀팁",
+            "channelId": "UCod3ACfa8UqqTuE10-MRnDA",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "살림넬라 Nella",
+            "channelId": "UCICOQJoBAGYhUh9FRg0VNEw",
             "message": "HTTP 503"
           },
           {
@@ -197,18 +207,38 @@
             "message": "HTTP 503"
           },
           {
+            "channel": "살림발견",
+            "channelId": "UCmTiG2aknS2bXq3-JrTl9ag",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "생활의 요정",
+            "channelId": "UCZ-4P4AV86082HedszdoqTQ",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "헤이즈 픽 Heize Pick",
+            "channelId": "UCTRCH9qQtS4rfGnYjapg89Q",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "도토리부부",
+            "channelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "소문난홈",
+            "channelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
+            "message": "HTTP 503"
+          },
+          {
             "channel": "살림남매",
             "channelId": "UCI3bXUVuHXHMAiurKj3Wm9A",
             "message": "HTTP 503"
           },
           {
-            "channel": "판다리뷰 (panda review)",
-            "channelId": "UCIYEkIpw1HkKBwwJXcnFJcA",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "온라인프리덤 Online freedom",
-            "channelId": "UCKikOnRUZTPyTSHqZ3gPLiw",
+            "channel": "박정희의 우아한 라이프(pjh_elegantlife)",
+            "channelId": "UClP-mrecWpQ3LyITzzVt7Mw",
             "message": "HTTP 503"
           },
           {
@@ -217,18 +247,28 @@
             "message": "HTTP 503"
           },
           {
+            "channel": "다이소",
+            "channelId": "UChz7dY8O1jTD8bXGJ8JgXEA",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "온라인프리덤 Online freedom",
+            "channelId": "UCKikOnRUZTPyTSHqZ3gPLiw",
+            "message": "HTTP 503"
+          },
+          {
             "channel": "봄집사",
             "channelId": "UCARh5WQzpBbU-r3HcJRXniA",
             "message": "HTTP 503"
           },
           {
-            "channel": "슬이뷰",
-            "channelId": "UC4RUS_IZjPOthrSel6zIT5A",
+            "channel": "냠냠",
+            "channelId": "UCZdZD_q4xh-8gKgWX949Yvg",
             "message": "HTTP 503"
           },
           {
-            "channel": "냠냠",
-            "channelId": "UCZdZD_q4xh-8gKgWX949Yvg",
+            "channel": "슬이뷰",
+            "channelId": "UC4RUS_IZjPOthrSel6zIT5A",
             "message": "HTTP 503"
           },
           {
@@ -242,78 +282,23 @@
             "message": "HTTP 503"
           },
           {
-            "channel": "두배로꿀팁",
-            "channelId": "UCod3ACfa8UqqTuE10-MRnDA",
+            "channel": "Kshop Korea",
+            "channelId": "UCdURyoNw78M0vJmPa7e4x6g",
             "message": "HTTP 503"
           },
           {
-            "channel": "헤이즈 픽 Heize Pick",
-            "channelId": "UCTRCH9qQtS4rfGnYjapg89Q",
+            "channel": "쇼핑OK",
+            "channelId": "UCma-S-Gt9RLXZp6bAI4DX0Q",
             "message": "HTTP 503"
           },
           {
-            "channel": "살림발견",
-            "channelId": "UCmTiG2aknS2bXq3-JrTl9ag",
+            "channel": "쿠로미쿠루미 Hodu",
+            "channelId": "UCg5usfk5FUhQ78c9fh_8Hqw",
             "message": "HTTP 503"
           },
           {
-            "channel": "꼼수살림",
-            "channelId": "UCj3LfARKs2hmDuIHhPYIO2A",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "도토리부부",
-            "channelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "생활의 요정",
-            "channelId": "UCZ-4P4AV86082HedszdoqTQ",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "소문난홈",
-            "channelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "랄라의살림기록",
-            "channelId": "UC1LWbxc3tNlZvtN7Rz5ag0Q",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "박정희의 우아한 라이프(pjh_elegantlife)",
-            "channelId": "UClP-mrecWpQ3LyITzzVt7Mw",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "돈벌쥐",
-            "channelId": "UCgArjx0NL02Ulo69__m8k_A",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "유교수의 AI 캠퍼스",
-            "channelId": "UCs8s8XqVIvUAhBW6P9qTyPw",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "지혜놀이",
-            "channelId": "UCN4PSAU5WD3x-wDNJJJnrYw",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "돈구리",
-            "channelId": "UCFZv9Gy8LtUR5hLpsTJGc-Q",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "유알남 - AI유튜브 알려주는 남자",
-            "channelId": "UCbr9JI1IIqlm6wU4AkOoslQ",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "성공지식백과",
-            "channelId": "UC-SyuGFlZXpGdR7WszgYBhw",
+            "channel": "집사와냥냥이 ",
+            "channelId": "UC5TlDGRwQ549W5-A4HbMzVg",
             "message": "HTTP 503"
           },
           {
@@ -322,48 +307,13 @@
             "message": "HTTP 503"
           },
           {
-            "channel": "우리동네사장",
-            "channelId": "UCN5PvV8tCLgZFwKTeod1VAw",
+            "channel": "랑데뷰",
+            "channelId": "UC7FDXdWaRw8QoTcrrkJugXQ",
             "message": "HTTP 503"
           },
           {
-            "channel": "빛오 BITOH",
-            "channelId": "UC4bAoQ4Y4G4gHS4kiivGF_g",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "돈선생",
-            "channelId": "UCzsP6gLcy69KHbivCaxbA3Q",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "인생득템",
-            "channelId": "UCTkmbPsKfY9zfolQKS7IHUQ",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "쇼핑하리",
-            "channelId": "UCYa9btmEBBlOLQU91Br7Egw",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "싸다구",
-            "channelId": "UCDaMXVEOx07UgZSgqpbwdXQ",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "디제이dj19",
-            "channelId": "UCtM9Jm52HjPVVmXgyXq5SfQ",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "삶은go",
-            "channelId": "UCAHN8AL9eQwkxn4fbdKzDyA",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "쇼핑신세계",
-            "channelId": "UClRPgPoU1oVOrtFPB2Ar4DA",
+            "channel": "신짱구형TV",
+            "channelId": "UCtn7DSJiRSihPiVQiUOPMrw",
             "message": "HTTP 503"
           },
           {
@@ -372,28 +322,53 @@
             "message": "HTTP 503"
           },
           {
-            "channel": "Reply Earth",
-            "channelId": "UCkja-3VSV8I_pmjArHqaOdQ",
+            "channel": "유튜브 만물상",
+            "channelId": "UCb9fYEsKp8yIg96-tijXyeA",
             "message": "HTTP 503"
           },
           {
-            "channel": "쇼츠쇼핑",
-            "channelId": "UC_B8_bpq6EbyB1fGqReXcXg",
+            "channel": "질서정연, jilseo",
+            "channelId": "UCVpor2T2wpe59cBqRXoXgfg",
             "message": "HTTP 503"
           },
           {
-            "channel": "트랜드남",
-            "channelId": "UCCg8H7ZGQD32ZdLHP6Io9YA",
+            "channel": "하옹 haoe",
+            "channelId": "UCFzCEdnu2xBBwNvhgPMY1Jg",
             "message": "HTTP 503"
           },
           {
-            "channel": "욤이네 살림",
-            "channelId": "UCzWAIUe-GdkbNlgBioEDbYQ",
+            "channel": "꼬모가든",
+            "channelId": "UCA25kuPXz8uxX1vOBXAddcA",
             "message": "HTTP 503"
           },
           {
-            "channel": "쇼핑하우",
-            "channelId": "UCs41s2-N-dtJNRlX_wpBTcQ",
+            "channel": "STEEL CINEMA",
+            "channelId": "UC_9EDuocDEzqZx2CzXMYKsQ",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "쑴라이프_똑똑한 살림로그",
+            "channelId": "UC6LoMlzXElas2xqqtV7nmfA",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "임쁨임",
+            "channelId": "UCSMXHb6eaO1kuURCBAzRO0g",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "꾸들TV - 꾸며들다",
+            "channelId": "UConGJCvITyfnPAT40Gm9KdQ",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "miss mone미스모네",
+            "channelId": "UCWSJuwm-vOJkLamhDfbVNTQ",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "verrejin 베르진",
+            "channelId": "UCaRP5cEDoF4Ic5gJ67ptREA",
             "message": "HTTP 503"
           },
           {
@@ -402,8 +377,18 @@
             "message": "HTTP 503"
           },
           {
-            "channel": "당뇨인생극장",
-            "channelId": "UCraoPki1ugqyn3pFZWyw-Cg",
+            "channel": "쇼핑하우",
+            "channelId": "UCs41s2-N-dtJNRlX_wpBTcQ",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "미셸의 미국일상 Michelle's Daily Life",
+            "channelId": "UCD_b7EgdRFeKVVyb_UCu9lQ",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "뚜리의 무해한 주방",
+            "channelId": "UCCPUkOCQRLU6oI5B5NSbMbQ",
             "message": "HTTP 503"
           },
           {
@@ -412,8 +397,18 @@
             "message": "HTTP 503"
           },
           {
-            "channel": "해달마트",
-            "channelId": "UCeTf7pGqkK9OwyBiCBbqfng",
+            "channel": "당뇨인생극장",
+            "channelId": "UCraoPki1ugqyn3pFZWyw-Cg",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "하니랑 hihani",
+            "channelId": "UCGi792Fynw9ma6vy162S6rQ",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "전, 효성입니다",
+            "channelId": "UCTamE9g1cVy7hz4Q1bE56cQ",
             "message": "HTTP 503"
           },
           {
@@ -422,68 +417,13 @@
             "message": "HTTP 503"
           },
           {
-            "channel": "아리마을",
-            "channelId": "UCrpW8_qfn51U3qc9tUWI8bA",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "우창우 풀영상 wuchangwu",
-            "channelId": "UCLzcLcab1BxzJ1aEFYX4cTw",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "맛킴",
-            "channelId": "UC7svIcWF4i1gvayNpMjuH7Q",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "홉썬",
-            "channelId": "UCMVZXTuay79klGA_zEVsf-w",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "고기마트푸드",
-            "channelId": "UCXZ56b4fRJNPkgrI9EhNNGQ",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "영희야 놀자",
-            "channelId": "UC8J493XIF53v-atKFq9WVdg",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "hossun",
-            "channelId": "UCjD5WO_No1ui7ZJiiMc6E8w",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "여수 서시장TV",
-            "channelId": "UCkASw9tSBlO717k5xId0urA",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "몽상공간 (Dreaming space)",
-            "channelId": "UC0mLKe0-94tTd0SJPSjnYQw",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "먕이 TV",
-            "channelId": "UCA7hSBwt6B6r5TEnb3kmtHA",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "슈퍼스타배수광",
-            "channelId": "UCfjv5ccb0V00KOHnQNPDHFg",
-            "message": "HTTP 503"
-          },
-          {
             "channel": "티파니",
             "channelId": "UCQ4LPiRfS0aFlSmvlVhNdYA",
             "message": "HTTP 503"
           },
           {
-            "channel": "박환희",
-            "channelId": "UC07PMfvy6KydBobPxL2TGpw",
+            "channel": "몽상공간 (Dreaming space)",
+            "channelId": "UC0mLKe0-94tTd0SJPSjnYQw",
             "message": "HTTP 503"
           },
           {
@@ -502,8 +442,13 @@
             "message": "HTTP 503"
           },
           {
-            "channel": "Orchid Purple",
-            "channelId": "UCtV6JDVs9ghAPktRhxnCL0g",
+            "channel": "휴먼인사이드",
+            "channelId": "UCIz_-1evnd2n-fJYQt6PcPw",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "MINDELI민델리",
+            "channelId": "UCNcstCjc7E85wttJMn7OD9Q",
             "message": "HTTP 503"
           },
           {
@@ -512,13 +457,8 @@
             "message": "HTTP 503"
           },
           {
-            "channel": "광고톡톡",
-            "channelId": "UCrR04qjW5rlFdB5W9J8krhg",
-            "message": "HTTP 503"
-          },
-          {
-            "channel": "WEEKDAYY 윅데이",
-            "channelId": "UC61w7oFkCFF1XpsxC8f8U2A",
+            "channel": "Harry Bloom 해리블룸",
+            "channelId": "UClf5YnlAOkNnOMQgr6Imc9A",
             "message": "HTTP 503"
           },
           {
@@ -532,13 +472,13 @@
             "message": "HTTP 503"
           },
           {
-            "channel": "Harry Bloom 해리블룸",
-            "channelId": "UClf5YnlAOkNnOMQgr6Imc9A",
+            "channel": "태리태리 taeritaeri",
+            "channelId": "UCC9XEedRtiWNIVrSI-JayZw",
             "message": "HTTP 503"
           },
           {
-            "channel": "RISABAE",
-            "channelId": "UC9kmlDcqksaOnCkC_qzGacA",
+            "channel": "WEEKDAYY 윅데이",
+            "channelId": "UC61w7oFkCFF1XpsxC8f8U2A",
             "message": "HTTP 503"
           },
           {
@@ -547,50 +487,101 @@
             "message": "HTTP 503"
           },
           {
-            "channel": "태리태리 taeritaeri",
-            "channelId": "UCC9XEedRtiWNIVrSI-JayZw",
+            "channel": "탈패션 FASHION",
+            "channelId": "UCvz69hskxi36eFq0rzUj_PA",
             "message": "HTTP 503"
           },
           {
-            "channel": "yeondukong 연두콩",
-            "channelId": "UCAUbDYDwV34yk6pYiZg_CzA",
+            "channel": "tvN D STUDIO",
+            "channelId": "UCLQ_lTDcNOj7VzNeW0kZ17w",
             "message": "HTTP 503"
           },
           {
-            "channel": "전국부업자랑",
-            "channelId": "UCeiF1YLabeX9mAuOc_qhm8Q",
+            "channel": "유영서 Yeongseo",
+            "channelId": "UCMvOdyC9uT5G0C-QnjdEv9A",
             "message": "HTTP 503"
           },
           {
-            "channel": "옹달샘지렁",
-            "channelId": "UCcJzah7punwRCXpj-QSPxWw",
+            "channel": "AI 리더스 연구소",
+            "channelId": "UCMD6dQUXm3ELqaiEs5yFycQ",
             "message": "HTTP 503"
           },
           {
-            "channel": "꿀배ggoolbae ASMR",
-            "channelId": "UCJZNNLnUHQxTuQWpIwqCnbQ",
+            "channel": "핫템모아",
+            "channelId": "UCJRnxt2SGUUq_UnZguUgO6w",
             "message": "HTTP 503"
           },
           {
-            "channel": "Y Journal",
-            "channelId": "UC9jfAJaHsqzA8ysdLF9tAzw",
+            "channel": "하이슬기 Hi Seulgi",
+            "channelId": "UCQIUpdrt5UOD2ykffc1wjBA",
             "message": "HTTP 503"
           },
           {
-            "channel": "위너스스토리",
-            "channelId": "UCoXqZNT04aLhU6Asi8We3iA",
+            "channel": "Harry Has",
+            "channelId": "UCOSB1BAWREqnFHWI1A4n6ow",
             "message": "HTTP 503"
           },
           {
-            "channel": "머니로드 - 돈 길치 가이드",
-            "channelId": "UCucFucgJnJKJRTEaO-_Fqsw",
+            "channel": "알로하 aloha",
+            "channelId": "UC_XkLhG1aXGeeCy91uXVEBQ",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "유청아 yucheongA",
+            "channelId": "UCxuMSLAu4P6JcU2i_ci9N1Q",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "쏠에티 SOLE.T",
+            "channelId": "UCv4zO2EV4El69-84YZ_XyRw",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "오션 OCEAN",
+            "channelId": "UCSx-2fuyotB8WA8KytyhACg",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "장박사의 구매중독",
+            "channelId": "UCXTqmMN0BuIVhk6v2BQlGoQ",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "소이진",
+            "channelId": "UCXHN8unWyGmUmqeHosG69Fg",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "우리U",
+            "channelId": "UC-lUa046Vi312VMPHWcplzA",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "핫템알림",
+            "channelId": "UCYIYsmtK2xrmJRHnNjQARnQ",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "reviewnik 리뷰닉",
+            "channelId": "UCi9dzt39TA4Pka9vbbOG4Xw",
+            "message": "HTTP 503"
+          },
+          {
+            "channel": "네이비",
+            "channelId": "UCJZn4-gz60Z59qefrPH208w",
             "message": "HTTP 503"
           }
         ],
-        "recentCandidates": 0,
-        "detailChecked": 0,
-        "detailErrorCount": 0,
-        "detailErrors": [],
+        "recentCandidates": 1,
+        "detailChecked": 1,
+        "detailErrorCount": 1,
+        "detailErrors": [
+          {
+            "id": "vS_8IpWSNqo",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          }
+        ],
         "rssFallbackChecked": 0,
         "rssFallbackAccepted": 0,
         "accepted": 0,
@@ -1084,16 +1075,16 @@
         "reason": "missing THREADS_DATA_API_KEY or endpoint"
       }
     },
-    "finishedAt": "2026-12-13T07:31:02.082Z",
+    "finishedAt": "2026-12-14T07:47:36.148Z",
     "added": {
       "youtube": 0,
       "instagram": 0,
       "threads": 0
     },
     "metricSnapshots": {
-      "sampledAt": "2026-12-13T07:31:01.487Z",
+      "sampledAt": "2026-12-14T07:47:35.591Z",
       "tracked": {
-        "youtube": 2246,
+        "youtube": 2231,
         "instagram": 1317,
         "threads": 215
       },
@@ -1103,9 +1094,9 @@
         "threads": 0
       }
     },
-    "version": "2026-12-13T07:31:02.082Z:1fb92059d70c",
+    "version": "2026-12-14T07:47:36.148Z:cbe285f63c03",
     "after": {
-      "youtube": 2246,
+      "youtube": 2231,
       "threads": 215,
       "instagram": 1317
     }
