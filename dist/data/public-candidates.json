@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T21:54:40.557Z",
+  "generatedAt": "2026-12-19T21:13:15.121Z",
   "note": "Instagram/Threads public no-login candidates without reliable engagement metrics. Not merged into ranking data.",
   "instagram": [],
   "threads": [
@@ -276,6 +276,12 @@
     },
     {
       "acct": "vintage_aldo",
+      "id": "DhISVAto_SG",
+      "link": "https://www.threads.com/@vintage_aldo/post/DhISVAto_SG",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "vintage_aldo",
       "id": "DhE8k-bjoTd",
       "link": "https://www.threads.com/@vintage_aldo/post/DhE8k-bjoTd",
       "reason": "public-page-without-views"
@@ -296,18 +302,6 @@
       "acct": "vintage_aldo",
       "id": "DhFEEWajv_3",
       "link": "https://www.threads.com/@vintage_aldo/post/DhFEEWajv_3",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "vintage_aldo",
-      "id": "DhEtaHvEmqZ",
-      "link": "https://www.threads.com/@vintage_aldo/post/DhEtaHvEmqZ",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "vintage_aldo",
-      "id": "DhEuVFekq68",
-      "link": "https://www.threads.com/@vintage_aldo/post/DhEuVFekq68",
       "reason": "public-page-without-views"
     },
     {
