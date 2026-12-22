@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T21:31:08.807Z",
+  "generatedAt": "2026-12-22T00:28:37.022Z",
   "note": "Instagram/Threads public no-login candidates without reliable engagement metrics. Not merged into ranking data.",
   "instagram": [],
   "threads": [
@@ -42,6 +42,18 @@
     },
     {
       "acct": "orion_on82",
+      "id": "DhNKnIWEdrV",
+      "link": "https://www.threads.com/@orion_on82/post/DhNKnIWEdrV",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
+      "id": "DhNKsUCEbpW",
+      "link": "https://www.threads.com/@orion_on82/post/DhNKsUCEbpW",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
       "id": "DhGHOU4kcnN",
       "link": "https://www.threads.com/@orion_on82/post/DhGHOU4kcnN",
       "reason": "public-page-without-views"
@@ -74,18 +86,6 @@
       "acct": "orion_on82",
       "id": "Dg-AeY0EQXj",
       "link": "https://www.threads.com/@orion_on82/post/Dg-AeY0EQXj",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "Dgw0XnPEYcG",
-      "link": "https://www.threads.com/@orion_on82/post/Dgw0XnPEYcG",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "Dgw0cWkkWii",
-      "link": "https://www.threads.com/@orion_on82/post/Dgw0cWkkWii",
       "reason": "public-page-without-views"
     },
     {
@@ -354,6 +354,12 @@
     },
     {
       "acct": "sunny.siot",
+      "id": "DhNMDf4kkdz",
+      "link": "https://www.threads.com/@sunny.siot/post/DhNMDf4kkdz",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "sunny.siot",
       "id": "DgMw2StEhfX",
       "link": "https://www.threads.com/@sunny.siot/post/DgMw2StEhfX",
       "reason": "public-page-without-views"
@@ -362,12 +368,6 @@
       "acct": "sunny.siot",
       "id": "DeuK16dDckI",
       "link": "https://www.threads.com/@sunny.siot/post/DeuK16dDckI",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "sunny.siot",
-      "id": "Dc3ctEcD0vF",
-      "link": "https://www.threads.com/@sunny.siot/post/Dc3ctEcD0vF",
       "reason": "public-page-without-views"
     }
   ]
