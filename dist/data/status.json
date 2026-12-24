@@ -1,16 +1,16 @@
 {
-  "version": "2026-12-23T22:53:06.854Z:d89caa8a483e",
-  "generatedAt": "2026-12-23T22:53:06.854Z",
+  "version": "2026-12-24T22:48:53.229Z:2e4cecb76278",
+  "generatedAt": "2026-12-24T22:48:53.229Z",
   "sourceUrl": "direct:no-login",
   "counts": {
-    "youtube": 2244,
+    "youtube": 2246,
     "threads": 215,
     "instagram": 1317
   },
   "dateRanges": {
     "youtube": {
       "min": "2018-02-24",
-      "max": "2026-12-23",
+      "max": "2026-12-24",
       "invalid": 0
     },
     "threads": {
@@ -27,10 +27,10 @@
   "collector": {
     "ok": true,
     "mode": "direct-no-login",
-    "startedAt": "2026-12-23T22:52:37.533Z",
+    "startedAt": "2026-12-24T22:48:30.588Z",
     "source": "youtube public no-login plus optional instagram/threads public-data providers with traffic-quality gates",
     "before": {
-      "youtube": 2230,
+      "youtube": 2244,
       "threads": 215,
       "instagram": 1317
     },
@@ -41,18 +41,12 @@
       "minMultiplier": 2
     },
     "pruned": {
-      "youtube": 7,
+      "youtube": 11,
       "instagram": 0,
       "threads": 0
     },
     "youtube": {
       "queries": [
-        {
-          "query": "한국 쇼츠 쇼핑 추천",
-          "found": 12,
-          "channels": 12,
-          "mode": "search-channel-rss"
-        },
         {
           "query": "다이소 추천 쇼츠",
           "found": 12,
@@ -66,19 +60,25 @@
           "mode": "search-channel-rss"
         },
         {
+          "query": "한국 쇼츠 쇼핑 추천",
+          "found": 12,
+          "channels": 12,
+          "mode": "search-channel-rss"
+        },
+        {
           "query": "먹거리 추천 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
         },
         {
-          "query": "간식 추천 쇼츠",
+          "query": "인테리어 소품 추천 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
         },
         {
-          "query": "인테리어 소품 추천 쇼츠",
+          "query": "간식 추천 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
@@ -138,13 +138,13 @@
           "mode": "search-channel-rss"
         },
         {
-          "query": "올리브영 추천템 쇼츠",
+          "query": "가성비 추천템 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
         },
         {
-          "query": "가성비 추천템 쇼츠",
+          "query": "올리브영 추천템 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
@@ -156,13 +156,13 @@
           "mode": "search-channel-rss"
         },
         {
-          "query": "자취템 추천 쇼츠",
+          "query": "청소 꿀템 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
         },
         {
-          "query": "청소 꿀템 쇼츠",
+          "query": "자취템 추천 쇼츠",
           "found": 12,
           "channels": 12,
           "mode": "search-channel-rss"
@@ -183,43 +183,13 @@
       "rejected": [
         {
           "rejected": true,
-          "id": "QPSjoqNgiGU",
-          "title": "이름 몰라도, 영상만 넣으면 쿠팡 제품 찾아줌",
-          "ch": "튜브렌즈TubeLens",
-          "views": 911,
-          "up": "2026-11-30",
-          "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
-          "dailyViews": 38,
-          "sourceQuery": "한국 쇼츠 쇼핑 추천",
-          "metricSource": "youtube-rss-feed",
-          "sourceChannelId": "UCZkWtvxRTnmY_4Vqdb19v0Q",
-          "sourceChannel": "튜브렌즈TubeLens",
-          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-        },
-        {
-          "rejected": true,
-          "id": "NBc-u8-QEVA",
-          "title": "청담샵 쌤들끼리 따라 산다는 올영세일 추천템 5가지",
-          "ch": "마롱 marong",
-          "views": 5656,
-          "up": "2026-12-04",
-          "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-          "dailyViews": 283,
-          "sourceQuery": "한국 쇼츠 쇼핑 추천",
-          "metricSource": "youtube-rss-feed",
-          "sourceChannelId": "UCDaYQyEp5BEbSo_gGUlFRaw",
-          "sourceChannel": "마롱 marong",
-          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-        },
-        {
-          "rejected": true,
           "id": "2xfz-iwgmYo",
           "title": "“이 화장품이 1,900원?” 월 순수익 4천만 원 남기는 비밀 창고",
           "ch": "온라인프리덤 Online freedom",
           "views": 1612,
           "up": "2026-11-27",
           "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-          "dailyViews": 60,
+          "dailyViews": 58,
           "sourceQuery": "다이소 추천 쇼츠",
           "metricSource": "youtube-rss-feed",
           "sourceChannelId": "UCKikOnRUZTPyTSHqZ3gPLiw",
@@ -231,10 +201,10 @@
           "id": "dQsgtiKAnjQ",
           "title": "372번 주방 투명시트지는 #두배로꿀팁 #주방투명시트지 #기름때방지시트지 #주방벽면보호 #shorts",
           "ch": "두배로꿀팁",
-          "views": 201,
+          "views": 202,
           "up": "2026-12-21",
           "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-          "dailyViews": 67,
+          "dailyViews": 51,
           "sourceQuery": "살림템 추천 쇼츠",
           "metricSource": "youtube-rss-feed",
           "sourceChannelId": "UCod3ACfa8UqqTuE10-MRnDA",
@@ -246,10 +216,25 @@
           "id": "0znO5GeWPpE",
           "title": "360번 여행용파우치는 #두배로꿀팁 #여행용파우치 #캐리어정리 #여행필수템 #shorts",
           "ch": "두배로꿀팁",
-          "views": 225,
+          "views": 226,
           "up": "2026-12-15",
           "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-          "dailyViews": 25,
+          "dailyViews": 23,
+          "sourceQuery": "살림템 추천 쇼츠",
+          "metricSource": "youtube-rss-feed",
+          "sourceChannelId": "UCod3ACfa8UqqTuE10-MRnDA",
+          "sourceChannel": "두배로꿀팁",
+          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+        },
+        {
+          "rejected": true,
+          "id": "BuEnLuhe0HY",
+          "title": "377번 무타공선반수납장 가벽가림막은 #두배로꿀팁 #무타공선반수납장 #가벽가림막 #공간분리인테리어 #shorts",
+          "ch": "두배로꿀팁",
+          "views": 1275,
+          "up": "2026-12-14",
+          "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
+          "dailyViews": 116,
           "sourceQuery": "살림템 추천 쇼츠",
           "metricSource": "youtube-rss-feed",
           "sourceChannelId": "UCod3ACfa8UqqTuE10-MRnDA",
@@ -261,10 +246,10 @@
           "id": "DshgO2aMz_M",
           "title": "359번 냉장고옆 수납거치대는 #두배로꿀팁 #냉장고옆수납거치대 #주방수납정리 #자석선반 #shorts",
           "ch": "두배로꿀팁",
-          "views": 980,
+          "views": 981,
           "up": "2026-12-11",
           "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
-          "dailyViews": 75,
+          "dailyViews": 70,
           "sourceQuery": "살림템 추천 쇼츠",
           "metricSource": "youtube-rss-feed",
           "sourceChannelId": "UCod3ACfa8UqqTuE10-MRnDA",
@@ -273,13 +258,73 @@
         },
         {
           "rejected": true,
+          "id": "yAPPNuUznuw",
+          "title": "나만 알기 아까운 쿠팡 꿀템 2가지!",
+          "ch": "꼼수살림",
+          "views": 18195,
+          "up": "2026-12-13",
+          "reason": "views<30000,daily<10000;fresh-old>10d",
+          "dailyViews": 1516,
+          "sourceQuery": "살림템 추천 쇼츠",
+          "metricSource": "youtube-rss-feed",
+          "sourceChannelId": "UCj3LfARKs2hmDuIHhPYIO2A",
+          "sourceChannel": "꼼수살림",
+          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+        },
+        {
+          "rejected": true,
+          "id": "q9TBQonbxaU",
+          "title": "이 작은 게 온풍기라고요? 🔥 고개까지 꺾여요 #생활꿀템 #꿀템 #살림템",
+          "ch": "살림발견",
+          "views": 13,
+          "up": "2026-12-20",
+          "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
+          "dailyViews": 3,
+          "sourceQuery": "살림템 추천 쇼츠",
+          "metricSource": "youtube-rss-feed",
+          "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
+          "sourceChannel": "살림발견",
+          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+        },
+        {
+          "rejected": true,
+          "id": "C8ft27Naf9g",
+          "title": "이게 충전선이라고요? 😳 날개를 펴면 폰이 서요 #생활꿀템 #꿀템 #살림템",
+          "ch": "살림발견",
+          "views": 13,
+          "up": "2026-12-20",
+          "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
+          "dailyViews": 3,
+          "sourceQuery": "살림템 추천 쇼츠",
+          "metricSource": "youtube-rss-feed",
+          "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
+          "sourceChannel": "살림발견",
+          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+        },
+        {
+          "rejected": true,
+          "id": "yGaapwMoN2c",
+          "title": "유리 물자국에 지친 사람이라면 지나치기 힘든 물만 묻혀 닦는 매직 행주 ✨🧽 #생활꿀템 #꿀템 #살림템 #살림초보 #생활용품 #유튜브쇼츠 #살림꿀템 #살림아이템 #쿠팡",
+          "ch": "살림발견",
+          "views": 379,
+          "up": "2026-12-17",
+          "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
+          "dailyViews": 47,
+          "sourceQuery": "살림템 추천 쇼츠",
+          "metricSource": "youtube-rss-feed",
+          "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
+          "sourceChannel": "살림발견",
+          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+        },
+        {
+          "rejected": true,
           "id": "4CJJcskVhbI",
           "title": "장바구니를 등에 멘다고? 이런 아이디어 처음이죠! #장바구니 #백팩 #장보기꿀템 #생활용품 #소문난홈",
           "ch": "소문난홈",
-          "views": 473,
+          "views": 480,
           "up": "2026-12-21",
           "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-          "dailyViews": 158,
+          "dailyViews": 120,
           "sourceQuery": "살림템 추천 쇼츠",
           "metricSource": "youtube-rss-feed",
           "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
@@ -294,7 +339,7 @@
           "views": 291,
           "up": "2026-12-15",
           "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-          "dailyViews": 32,
+          "dailyViews": 29,
           "sourceQuery": "살림템 추천 쇼츠",
           "metricSource": "youtube-rss-feed",
           "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
@@ -308,13 +353,28 @@
           "ch": "소문난홈",
           "views": 556,
           "up": "2026-12-14",
-          "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-          "dailyViews": 56,
+          "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
+          "dailyViews": 51,
           "sourceQuery": "살림템 추천 쇼츠",
           "metricSource": "youtube-rss-feed",
           "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
           "sourceChannel": "소문난홈",
           "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+        },
+        {
+          "rejected": true,
+          "id": "gWeUZ_iAeiA",
+          "title": "싱크대에 걸기만 하면 끝! 접이식 주방 쓰레기통 #주방용품 #살림꿀팁 #휴지통 #소문난홈 #생활용품",
+          "ch": "소문난홈",
+          "views": 0,
+          "up": "2026-12-22",
+          "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
+          "dailyViews": 0,
+          "sourceQuery": "살림템 추천 쇼츠",
+          "metricSource": "https://yt.chocolatemoo53.com",
+          "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
+          "sourceChannel": "소문난홈",
+          "evidence": "youtube-search-channel-rss-public-metadata"
         },
         {
           "rejected": true,
@@ -324,7 +384,7 @@
           "views": 1087,
           "up": "2026-12-09",
           "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-          "dailyViews": 72,
+          "dailyViews": 68,
           "sourceQuery": "살림템 추천 쇼츠",
           "metricSource": "youtube-rss-feed",
           "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
@@ -348,118 +408,13 @@
         },
         {
           "rejected": true,
-          "id": "vrVZljaGXWw",
-          "title": "겨울철 빨래 안 마를 때 이런 방법이? #온열빨래건조대 #빨래건조 #접이식건조대 #살림꿀템 #소문난홈",
-          "ch": "소문난홈",
-          "views": 1285,
-          "up": "2026-12-07",
-          "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-          "dailyViews": 76,
-          "sourceQuery": "살림템 추천 쇼츠",
-          "metricSource": "youtube-rss-feed",
-          "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
-          "sourceChannel": "소문난홈",
-          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-        },
-        {
-          "rejected": true,
-          "id": "efvNNWR9iCA",
-          "title": "전자레인지 3분! 바삭한 수제 감자칩 & 감자 싹 안 나게 보관하는 법 🥔 #Shorts",
-          "ch": "한입꿀팁",
-          "views": 187,
-          "up": "2026-12-20",
-          "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-          "dailyViews": 47,
-          "sourceQuery": "살림템 추천 쇼츠",
-          "metricSource": "youtube-rss-feed",
-          "sourceChannelId": "UCa7XJh5_3cjMA8O4aE_DgEQ",
-          "sourceChannel": "한입꿀팁",
-          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-        },
-        {
-          "rejected": true,
-          "id": "q9TBQonbxaU",
-          "title": "이 작은 게 온풍기라고요? 🔥 고개까지 꺾여요 #생활꿀템 #꿀템 #살림템",
-          "ch": "살림발견",
-          "views": 12,
-          "up": "2026-12-20",
-          "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-          "dailyViews": 3,
-          "sourceQuery": "살림템 추천 쇼츠",
-          "metricSource": "youtube-rss-feed",
-          "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
-          "sourceChannel": "살림발견",
-          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-        },
-        {
-          "rejected": true,
-          "id": "C8ft27Naf9g",
-          "title": "이게 충전선이라고요? 😳 날개를 펴면 폰이 서요 #생활꿀템 #꿀템 #살림템",
-          "ch": "살림발견",
-          "views": 12,
-          "up": "2026-12-20",
-          "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-          "dailyViews": 3,
-          "sourceQuery": "살림템 추천 쇼츠",
-          "metricSource": "youtube-rss-feed",
-          "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
-          "sourceChannel": "살림발견",
-          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-        },
-        {
-          "rejected": true,
-          "id": "yGaapwMoN2c",
-          "title": "유리 물자국에 지친 사람이라면 지나치기 힘든 물만 묻혀 닦는 매직 행주 ✨🧽 #생활꿀템 #꿀템 #살림템 #살림초보 #생활용품 #유튜브쇼츠 #살림꿀템 #살림아이템 #쿠팡",
-          "ch": "살림발견",
-          "views": 378,
-          "up": "2026-12-17",
-          "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-          "dailyViews": 54,
-          "sourceQuery": "살림템 추천 쇼츠",
-          "metricSource": "youtube-rss-feed",
-          "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
-          "sourceChannel": "살림발견",
-          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-        },
-        {
-          "rejected": true,
-          "id": "xvHljHzLJ2k",
-          "title": "끝부분 썰 때마다 아찔했다면, 보호 홀더 채칼 ✋🔪 #생활꿀템 #꿀템 #살림템",
-          "ch": "살림발견",
-          "views": 402,
-          "up": "2026-12-14",
-          "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-          "dailyViews": 40,
-          "sourceQuery": "살림템 추천 쇼츠",
-          "metricSource": "youtube-rss-feed",
-          "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
-          "sourceChannel": "살림발견",
-          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-        },
-        {
-          "rejected": true,
-          "id": "yAPPNuUznuw",
-          "title": "나만 알기 아까운 쿠팡 꿀템 2가지!",
-          "ch": "꼼수살림",
-          "views": 18118,
-          "up": "2026-12-13",
-          "reason": "views<30000,daily<10000;fresh-old>10d",
-          "dailyViews": 1647,
-          "sourceQuery": "살림템 추천 쇼츠",
-          "metricSource": "youtube-rss-feed",
-          "sourceChannelId": "UCj3LfARKs2hmDuIHhPYIO2A",
-          "sourceChannel": "꼼수살림",
-          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-        },
-        {
-          "rejected": true,
           "id": "2jRcHTlFiPY",
           "title": "올해 내돈내산 살림템 중에 제일 잘산템❤️ #살림템 #살림꿀템 #살림노하우 #살림팁",
           "ch": "도토리부부",
-          "views": 1945,
+          "views": 1953,
           "up": "2026-12-10",
           "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-          "dailyViews": 139,
+          "dailyViews": 130,
           "sourceQuery": "살림템 추천 쇼츠",
           "metricSource": "youtube-rss-feed",
           "sourceChannelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
@@ -471,10 +426,55 @@
           "id": "KSY0EEuwkrM",
           "title": "컬리멤버스 7년차! 배달 대신 즐겨먹는 밀키트 3가지 추천🥘 #컬리추천템 #마켓컬리 #마켓컬리추천템 #컬리밀키트",
           "ch": "도토리부부",
-          "views": 7067,
+          "views": 7101,
           "up": "2026-12-08",
           "reason": "views<30000,daily<10000;fresh-old>10d",
-          "dailyViews": 442,
+          "dailyViews": 418,
+          "sourceQuery": "살림템 추천 쇼츠",
+          "metricSource": "youtube-rss-feed",
+          "sourceChannelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
+          "sourceChannel": "도토리부부",
+          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+        },
+        {
+          "rejected": true,
+          "id": "l7dF_jF0GPU",
+          "title": "컬리멤버스 7년차! 매년 겨울 재구매하는 겨울간식 2가지⛄️ #마켓컬리추천템 #컬리추천템 #컬리간식 #마켓컬리간식",
+          "ch": "도토리부부",
+          "views": 4518,
+          "up": "2026-12-07",
+          "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
+          "dailyViews": 251,
+          "sourceQuery": "살림템 추천 쇼츠",
+          "metricSource": "youtube-rss-feed",
+          "sourceChannelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
+          "sourceChannel": "도토리부부",
+          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+        },
+        {
+          "rejected": true,
+          "id": "OX0c35Z9_LE",
+          "title": "인터넷 바꿀때 최대 지원금 받는 방법🪄 #살림팁 #인터넷가입 #렌트리 #인터넷재약정",
+          "ch": "도토리부부",
+          "views": 307,
+          "up": "2026-12-05",
+          "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
+          "dailyViews": 15,
+          "sourceQuery": "살림템 추천 쇼츠",
+          "metricSource": "youtube-rss-feed",
+          "sourceChannelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
+          "sourceChannel": "도토리부부",
+          "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+        },
+        {
+          "rejected": true,
+          "id": "XtPjrcqqm9U",
+          "title": "금 간 타일 방치하고 있다면? 꼭 봐야할 영상🔨 #살림꿀팁 #살림팁 #타일보수",
+          "ch": "도토리부부",
+          "views": 1202,
+          "up": "2026-12-02",
+          "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
+          "dailyViews": 52,
           "sourceQuery": "살림템 추천 쇼츠",
           "metricSource": "youtube-rss-feed",
           "sourceChannelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
@@ -487,42 +487,12 @@
         "channelsFound": 80,
         "feedsChecked": 80,
         "feedErrors": [],
-        "recentCandidates": 154,
-        "detailChecked": 0,
-        "detailErrorCount": 180,
+        "recentCandidates": 130,
+        "detailChecked": 41,
+        "detailErrorCount": 53,
         "detailErrors": [
           {
-            "id": "e2_28RLkPrQ",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "4mRa1othyuI",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "0PmjQddAL-Q",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "8dVdh_unFTc",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "fGuPBENMcQU",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "KTdl5GWfPyM",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "oZicGaeLjtE",
+            "id": "nbNUnKolRKE",
             "source": "https://inv.thepixora.com",
             "message": "fetch failed"
           },
@@ -533,401 +503,266 @@
           },
           {
             "id": "KTdl5GWfPyM",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "e2_28RLkPrQ",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "0PmjQddAL-Q",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "4mRa1othyuI",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "oZicGaeLjtE",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "8dVdh_unFTc",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
           },
           {
             "id": "fGuPBENMcQU",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "FxBVw2OkA6Q",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "KTdl5GWfPyM",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] KTdl5GWfPyM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "SbeJPe5Bv-M",
             "source": "https://inv.thepixora.com",
             "message": "fetch failed"
           },
           {
-            "id": "SbeJPe5Bv-M",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "0PmjQddAL-Q",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] 0PmjQddAL-Q: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "wyvoMEFIYMk",
+            "id": "x_nfGJ9YzpI",
             "source": "https://inv.thepixora.com",
             "message": "fetch failed"
           },
           {
-            "id": "FxBVw2OkA6Q",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] FxBVw2OkA6Q: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
+            "id": "oZicGaeLjtE",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "oJi6TzVtiGM",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
           },
           {
             "id": "gWeUZ_iAeiA",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "9zqyn9H4OoI",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "2m1r5DUeeuo",
             "source": "https://inv.thepixora.com",
             "message": "fetch failed"
           },
           {
             "id": "e2_28RLkPrQ",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] e2_28RLkPrQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "9zqyn9H4OoI",
             "source": "https://inv.thepixora.com",
             "message": "fetch failed"
           },
           {
-            "id": "wyvoMEFIYMk",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
+            "id": "0PmjQddAL-Q",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
           },
           {
-            "id": "fGuPBENMcQU",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] fGuPBENMcQU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
+            "id": "1UzbCXSAP3s",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
           },
           {
             "id": "8dVdh_unFTc",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] 8dVdh_unFTc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "2m1r5DUeeuo",
             "source": "https://inv.thepixora.com",
             "message": "fetch failed"
           },
           {
-            "id": "ts5872YkAPs",
+            "id": "b-G78_PSqwY",
             "source": "https://inv.thepixora.com",
             "message": "fetch failed"
           },
           {
-            "id": "gWeUZ_iAeiA",
+            "id": "7z9RokZhQeU",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "4scxI7K9FqU",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "5VbpTtZ79oE",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "sdq5WaNL5Z0",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "eUvvPFofA_M",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "ti1g3iWYNQY",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "t1o_dAGHiAI",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "-LM9jQJ2FGY",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "1tlOjpsibhA",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "99qP90wP9TY",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "1L1Cd1grNes",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "sSaRXAgwVmA",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "Pn-uRmakJZ4",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "OJT4ZgUKP98",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "OQZHJzm_OLs",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "UFRkSFADwtg",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "yegDGTrw4yk",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "XUXMa_708fw",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "PoHM0jyEimo",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "iAtAsiXI8yM",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "w3yJo4C0r8A",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "61_Y-YVfBqs",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "4gpLzxaX4AQ",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "9kF9qEJkLd4",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "fVENfjQViNk",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "1Z6QFwTYz2U",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "Ky0Cxfug3hQ",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "gxn5A8bQVMA",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "VV2GNih_7dQ",
+            "source": "https://inv.thepixora.com",
+            "message": "fetch failed"
+          },
+          {
+            "id": "Ky0Cxfug3hQ",
             "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
+            "message": "HTTP 429"
           },
           {
-            "id": "9zqyn9H4OoI",
+            "id": "gxn5A8bQVMA",
             "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
+            "message": "HTTP 429"
           },
           {
-            "id": "oZicGaeLjtE",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] oZicGaeLjtE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
+            "id": "VV2GNih_7dQ",
+            "source": "https://yt.chocolatemoo53.com",
+            "message": "HTTP 429"
           },
           {
-            "id": "9hLtmMkGYUc",
+            "id": "zRqxtgl0Nqs",
             "source": "https://inv.thepixora.com",
             "message": "fetch failed"
           },
           {
-            "id": "2m1r5DUeeuo",
+            "id": "zRqxtgl0Nqs",
             "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
+            "message": "HTTP 429"
           },
           {
-            "id": "ts5872YkAPs",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "9hLtmMkGYUc",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "4mRa1othyuI",
+            "id": "gxn5A8bQVMA",
             "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] 4mRa1othyuI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
+            "message": "ERROR: [youtube] gxn5A8bQVMA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
           },
           {
-            "id": "E72vGM98IzY",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "E72vGM98IzY",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "SbeJPe5Bv-M",
+            "id": "Ky0Cxfug3hQ",
             "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] SbeJPe5Bv-M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
+            "message": "ERROR: [youtube] Ky0Cxfug3hQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
           },
           {
-            "id": "M6_s_boGpjk",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "M6_s_boGpjk",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "9hLtmMkGYUc",
+            "id": "VV2GNih_7dQ",
             "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] 9hLtmMkGYUc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
+            "message": "ERROR: [youtube] VV2GNih_7dQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
           },
           {
-            "id": "yaxmRSfyKBY",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "yaxmRSfyKBY",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "9zqyn9H4OoI",
+            "id": "zRqxtgl0Nqs",
             "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] 9zqyn9H4OoI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "j0L4b-3PZuo",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "wyvoMEFIYMk",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] wyvoMEFIYMk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "fM-bhpXEg9k",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "j0L4b-3PZuo",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "2m1r5DUeeuo",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] 2m1r5DUeeuo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "gWeUZ_iAeiA",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] gWeUZ_iAeiA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "xk6oz8RuJQg",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "w7YaQeWEYFg",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "fM-bhpXEg9k",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "xk6oz8RuJQg",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "ts5872YkAPs",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] ts5872YkAPs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "w7YaQeWEYFg",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "IUkwWYcZESw",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "IUkwWYcZESw",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "E72vGM98IzY",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] E72vGM98IzY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "pZQwnW8SJSw",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "pZQwnW8SJSw",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "M6_s_boGpjk",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] M6_s_boGpjk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "cTYHtDdB6Y4",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "cTYHtDdB6Y4",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "j0L4b-3PZuo",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] j0L4b-3PZuo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "SPzBfi4g9lo",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "fM-bhpXEg9k",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] fM-bhpXEg9k: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "lVvDhhExwEI",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "w7YaQeWEYFg",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] w7YaQeWEYFg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "XIbXb_2qyk4",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "SPzBfi4g9lo",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "yaxmRSfyKBY",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] yaxmRSfyKBY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "8GrimlW3Gzs",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "xk6oz8RuJQg",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] xk6oz8RuJQg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-          },
-          {
-            "id": "lVvDhhExwEI",
-            "source": "https://yt.chocolatemoo53.com",
-            "message": "HTTP 403"
-          },
-          {
-            "id": "aWVQgvDa45s",
-            "source": "https://inv.thepixora.com",
-            "message": "fetch failed"
-          },
-          {
-            "id": "IUkwWYcZESw",
-            "source": "yt-dlp-video-detail",
-            "message": "ERROR: [youtube] IUkwWYcZESw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
+            "message": "ERROR: [youtube] zRqxtgl0Nqs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
           }
         ],
-        "rssFallbackChecked": 94,
-        "rssFallbackAccepted": 59,
-        "accepted": 55,
+        "rssFallbackChecked": 85,
+        "rssFallbackAccepted": 52,
+        "accepted": 46,
         "trendAccepted": 10,
-        "freshAccepted": 45,
+        "freshAccepted": 36,
         "rejected": [
-          {
-            "rejected": true,
-            "id": "QPSjoqNgiGU",
-            "title": "이름 몰라도, 영상만 넣으면 쿠팡 제품 찾아줌",
-            "ch": "튜브렌즈TubeLens",
-            "views": 911,
-            "up": "2026-11-30",
-            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
-            "dailyViews": 38,
-            "sourceQuery": "한국 쇼츠 쇼핑 추천",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCZkWtvxRTnmY_4Vqdb19v0Q",
-            "sourceChannel": "튜브렌즈TubeLens",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
-            "id": "NBc-u8-QEVA",
-            "title": "청담샵 쌤들끼리 따라 산다는 올영세일 추천템 5가지",
-            "ch": "마롱 marong",
-            "views": 5656,
-            "up": "2026-12-04",
-            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-            "dailyViews": 283,
-            "sourceQuery": "한국 쇼츠 쇼핑 추천",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCDaYQyEp5BEbSo_gGUlFRaw",
-            "sourceChannel": "마롱 marong",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
           {
             "rejected": true,
             "id": "2xfz-iwgmYo",
@@ -936,7 +771,7 @@
             "views": 1612,
             "up": "2026-11-27",
             "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-            "dailyViews": 60,
+            "dailyViews": 58,
             "sourceQuery": "다이소 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCKikOnRUZTPyTSHqZ3gPLiw",
@@ -948,10 +783,10 @@
             "id": "dQsgtiKAnjQ",
             "title": "372번 주방 투명시트지는 #두배로꿀팁 #주방투명시트지 #기름때방지시트지 #주방벽면보호 #shorts",
             "ch": "두배로꿀팁",
-            "views": 201,
+            "views": 202,
             "up": "2026-12-21",
             "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-            "dailyViews": 67,
+            "dailyViews": 51,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCod3ACfa8UqqTuE10-MRnDA",
@@ -963,10 +798,25 @@
             "id": "0znO5GeWPpE",
             "title": "360번 여행용파우치는 #두배로꿀팁 #여행용파우치 #캐리어정리 #여행필수템 #shorts",
             "ch": "두배로꿀팁",
-            "views": 225,
+            "views": 226,
             "up": "2026-12-15",
             "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-            "dailyViews": 25,
+            "dailyViews": 23,
+            "sourceQuery": "살림템 추천 쇼츠",
+            "metricSource": "youtube-rss-feed",
+            "sourceChannelId": "UCod3ACfa8UqqTuE10-MRnDA",
+            "sourceChannel": "두배로꿀팁",
+            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+          },
+          {
+            "rejected": true,
+            "id": "BuEnLuhe0HY",
+            "title": "377번 무타공선반수납장 가벽가림막은 #두배로꿀팁 #무타공선반수납장 #가벽가림막 #공간분리인테리어 #shorts",
+            "ch": "두배로꿀팁",
+            "views": 1275,
+            "up": "2026-12-14",
+            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
+            "dailyViews": 116,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCod3ACfa8UqqTuE10-MRnDA",
@@ -978,10 +828,10 @@
             "id": "DshgO2aMz_M",
             "title": "359번 냉장고옆 수납거치대는 #두배로꿀팁 #냉장고옆수납거치대 #주방수납정리 #자석선반 #shorts",
             "ch": "두배로꿀팁",
-            "views": 980,
+            "views": 981,
             "up": "2026-12-11",
             "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
-            "dailyViews": 75,
+            "dailyViews": 70,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCod3ACfa8UqqTuE10-MRnDA",
@@ -990,13 +840,73 @@
           },
           {
             "rejected": true,
+            "id": "yAPPNuUznuw",
+            "title": "나만 알기 아까운 쿠팡 꿀템 2가지!",
+            "ch": "꼼수살림",
+            "views": 18195,
+            "up": "2026-12-13",
+            "reason": "views<30000,daily<10000;fresh-old>10d",
+            "dailyViews": 1516,
+            "sourceQuery": "살림템 추천 쇼츠",
+            "metricSource": "youtube-rss-feed",
+            "sourceChannelId": "UCj3LfARKs2hmDuIHhPYIO2A",
+            "sourceChannel": "꼼수살림",
+            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+          },
+          {
+            "rejected": true,
+            "id": "q9TBQonbxaU",
+            "title": "이 작은 게 온풍기라고요? 🔥 고개까지 꺾여요 #생활꿀템 #꿀템 #살림템",
+            "ch": "살림발견",
+            "views": 13,
+            "up": "2026-12-20",
+            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
+            "dailyViews": 3,
+            "sourceQuery": "살림템 추천 쇼츠",
+            "metricSource": "youtube-rss-feed",
+            "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
+            "sourceChannel": "살림발견",
+            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+          },
+          {
+            "rejected": true,
+            "id": "C8ft27Naf9g",
+            "title": "이게 충전선이라고요? 😳 날개를 펴면 폰이 서요 #생활꿀템 #꿀템 #살림템",
+            "ch": "살림발견",
+            "views": 13,
+            "up": "2026-12-20",
+            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
+            "dailyViews": 3,
+            "sourceQuery": "살림템 추천 쇼츠",
+            "metricSource": "youtube-rss-feed",
+            "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
+            "sourceChannel": "살림발견",
+            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+          },
+          {
+            "rejected": true,
+            "id": "yGaapwMoN2c",
+            "title": "유리 물자국에 지친 사람이라면 지나치기 힘든 물만 묻혀 닦는 매직 행주 ✨🧽 #생활꿀템 #꿀템 #살림템 #살림초보 #생활용품 #유튜브쇼츠 #살림꿀템 #살림아이템 #쿠팡",
+            "ch": "살림발견",
+            "views": 379,
+            "up": "2026-12-17",
+            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
+            "dailyViews": 47,
+            "sourceQuery": "살림템 추천 쇼츠",
+            "metricSource": "youtube-rss-feed",
+            "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
+            "sourceChannel": "살림발견",
+            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+          },
+          {
+            "rejected": true,
             "id": "4CJJcskVhbI",
             "title": "장바구니를 등에 멘다고? 이런 아이디어 처음이죠! #장바구니 #백팩 #장보기꿀템 #생활용품 #소문난홈",
             "ch": "소문난홈",
-            "views": 473,
+            "views": 480,
             "up": "2026-12-21",
             "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-            "dailyViews": 158,
+            "dailyViews": 120,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
@@ -1011,7 +921,7 @@
             "views": 291,
             "up": "2026-12-15",
             "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-            "dailyViews": 32,
+            "dailyViews": 29,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
@@ -1025,13 +935,28 @@
             "ch": "소문난홈",
             "views": 556,
             "up": "2026-12-14",
-            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-            "dailyViews": 56,
+            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
+            "dailyViews": 51,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
             "sourceChannel": "소문난홈",
             "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+          },
+          {
+            "rejected": true,
+            "id": "gWeUZ_iAeiA",
+            "title": "싱크대에 걸기만 하면 끝! 접이식 주방 쓰레기통 #주방용품 #살림꿀팁 #휴지통 #소문난홈 #생활용품",
+            "ch": "소문난홈",
+            "views": 0,
+            "up": "2026-12-22",
+            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
+            "dailyViews": 0,
+            "sourceQuery": "살림템 추천 쇼츠",
+            "metricSource": "https://yt.chocolatemoo53.com",
+            "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
+            "sourceChannel": "소문난홈",
+            "evidence": "youtube-search-channel-rss-public-metadata"
           },
           {
             "rejected": true,
@@ -1041,7 +966,7 @@
             "views": 1087,
             "up": "2026-12-09",
             "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-            "dailyViews": 72,
+            "dailyViews": 68,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
@@ -1065,118 +990,13 @@
           },
           {
             "rejected": true,
-            "id": "vrVZljaGXWw",
-            "title": "겨울철 빨래 안 마를 때 이런 방법이? #온열빨래건조대 #빨래건조 #접이식건조대 #살림꿀템 #소문난홈",
-            "ch": "소문난홈",
-            "views": 1285,
-            "up": "2026-12-07",
-            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-            "dailyViews": 76,
-            "sourceQuery": "살림템 추천 쇼츠",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
-            "sourceChannel": "소문난홈",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
-            "id": "efvNNWR9iCA",
-            "title": "전자레인지 3분! 바삭한 수제 감자칩 & 감자 싹 안 나게 보관하는 법 🥔 #Shorts",
-            "ch": "한입꿀팁",
-            "views": 187,
-            "up": "2026-12-20",
-            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-            "dailyViews": 47,
-            "sourceQuery": "살림템 추천 쇼츠",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCa7XJh5_3cjMA8O4aE_DgEQ",
-            "sourceChannel": "한입꿀팁",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
-            "id": "q9TBQonbxaU",
-            "title": "이 작은 게 온풍기라고요? 🔥 고개까지 꺾여요 #생활꿀템 #꿀템 #살림템",
-            "ch": "살림발견",
-            "views": 12,
-            "up": "2026-12-20",
-            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-            "dailyViews": 3,
-            "sourceQuery": "살림템 추천 쇼츠",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
-            "sourceChannel": "살림발견",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
-            "id": "C8ft27Naf9g",
-            "title": "이게 충전선이라고요? 😳 날개를 펴면 폰이 서요 #생활꿀템 #꿀템 #살림템",
-            "ch": "살림발견",
-            "views": 12,
-            "up": "2026-12-20",
-            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-            "dailyViews": 3,
-            "sourceQuery": "살림템 추천 쇼츠",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
-            "sourceChannel": "살림발견",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
-            "id": "yGaapwMoN2c",
-            "title": "유리 물자국에 지친 사람이라면 지나치기 힘든 물만 묻혀 닦는 매직 행주 ✨🧽 #생활꿀템 #꿀템 #살림템 #살림초보 #생활용품 #유튜브쇼츠 #살림꿀템 #살림아이템 #쿠팡",
-            "ch": "살림발견",
-            "views": 378,
-            "up": "2026-12-17",
-            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-            "dailyViews": 54,
-            "sourceQuery": "살림템 추천 쇼츠",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
-            "sourceChannel": "살림발견",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
-            "id": "xvHljHzLJ2k",
-            "title": "끝부분 썰 때마다 아찔했다면, 보호 홀더 채칼 ✋🔪 #생활꿀템 #꿀템 #살림템",
-            "ch": "살림발견",
-            "views": 402,
-            "up": "2026-12-14",
-            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-            "dailyViews": 40,
-            "sourceQuery": "살림템 추천 쇼츠",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCmTiG2aknS2bXq3-JrTl9ag",
-            "sourceChannel": "살림발견",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
-            "id": "yAPPNuUznuw",
-            "title": "나만 알기 아까운 쿠팡 꿀템 2가지!",
-            "ch": "꼼수살림",
-            "views": 18118,
-            "up": "2026-12-13",
-            "reason": "views<30000,daily<10000;fresh-old>10d",
-            "dailyViews": 1647,
-            "sourceQuery": "살림템 추천 쇼츠",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCj3LfARKs2hmDuIHhPYIO2A",
-            "sourceChannel": "꼼수살림",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
             "id": "2jRcHTlFiPY",
             "title": "올해 내돈내산 살림템 중에 제일 잘산템❤️ #살림템 #살림꿀템 #살림노하우 #살림팁",
             "ch": "도토리부부",
-            "views": 1945,
+            "views": 1953,
             "up": "2026-12-10",
             "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-            "dailyViews": 139,
+            "dailyViews": 130,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
@@ -1188,10 +1008,10 @@
             "id": "KSY0EEuwkrM",
             "title": "컬리멤버스 7년차! 배달 대신 즐겨먹는 밀키트 3가지 추천🥘 #컬리추천템 #마켓컬리 #마켓컬리추천템 #컬리밀키트",
             "ch": "도토리부부",
-            "views": 7067,
+            "views": 7101,
             "up": "2026-12-08",
             "reason": "views<30000,daily<10000;fresh-old>10d",
-            "dailyViews": 442,
+            "dailyViews": 418,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
@@ -1203,10 +1023,10 @@
             "id": "l7dF_jF0GPU",
             "title": "컬리멤버스 7년차! 매년 겨울 재구매하는 겨울간식 2가지⛄️ #마켓컬리추천템 #컬리추천템 #컬리간식 #마켓컬리간식",
             "ch": "도토리부부",
-            "views": 4515,
+            "views": 4518,
             "up": "2026-12-07",
             "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-            "dailyViews": 266,
+            "dailyViews": 251,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
@@ -1218,10 +1038,10 @@
             "id": "OX0c35Z9_LE",
             "title": "인터넷 바꿀때 최대 지원금 받는 방법🪄 #살림팁 #인터넷가입 #렌트리 #인터넷재약정",
             "ch": "도토리부부",
-            "views": 304,
+            "views": 307,
             "up": "2026-12-05",
             "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
-            "dailyViews": 16,
+            "dailyViews": 15,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
@@ -1233,10 +1053,10 @@
             "id": "XtPjrcqqm9U",
             "title": "금 간 타일 방치하고 있다면? 꼭 봐야할 영상🔨 #살림꿀팁 #살림팁 #타일보수",
             "ch": "도토리부부",
-            "views": 1199,
+            "views": 1202,
             "up": "2026-12-02",
             "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-            "dailyViews": 55,
+            "dailyViews": 52,
             "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
             "sourceChannelId": "UCk5Bi2UBCiTmhUiSSxW1e_A",
@@ -1245,108 +1065,153 @@
           },
           {
             "rejected": true,
-            "id": "86bE_6Vw_7o",
-            "title": "GREEN ARCHIVE 진짜보다 더 진짜 같은 조화 추천 #플랜테리어 #그린아카이브 #오늘의집 #오늘의집크리에이터 #스페셜크리에이터",
-            "ch": "유진이의 사부작 2yujin22",
-            "views": 565,
-            "up": "2026-11-30",
-            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
-            "dailyViews": 24,
-            "sourceQuery": "인테리어 소품 추천 쇼츠",
+            "id": "3GT5JXZR_vc",
+            "title": "파김치 된 날 매일쓰는 쿠팡 꿀템 #살림 #김장",
+            "ch": "살림넬라 Nella",
+            "views": 1192,
+            "up": "2026-12-02",
+            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
+            "dailyViews": 52,
+            "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UC5-dKkSpqGP2NAkjqC-77dw",
-            "sourceChannel": "유진이의 사부작 2yujin22",
+            "sourceChannelId": "UCICOQJoBAGYhUh9FRg0VNEw",
+            "sourceChannel": "살림넬라 Nella",
             "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
           },
           {
             "rejected": true,
-            "id": "S3-3yyErZPI",
-            "title": "집에서 만드는 인테리어 소품 # #roomdecor #3dprinting # #home #집꾸미기",
-            "ch": "유진이의 사부작 2yujin22",
-            "views": 1179,
-            "up": "2026-11-29",
+            "id": "PYzyF07JZrs",
+            "title": "겨울 추천 살림템! 휴젠트 설치 불가 우리집",
+            "ch": "살림넬라 Nella",
+            "views": 107,
+            "up": "2026-11-18",
+            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
+            "dailyViews": 3,
+            "sourceQuery": "살림템 추천 쇼츠",
+            "metricSource": "youtube-rss-feed",
+            "sourceChannelId": "UCICOQJoBAGYhUh9FRg0VNEw",
+            "sourceChannel": "살림넬라 Nella",
+            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+          },
+          {
+            "rejected": true,
+            "id": "IPa7O_GI9Ts",
+            "title": "다이소 정리 추천템",
+            "ch": "살림넬라 Nella",
+            "views": 1944,
+            "up": "2026-11-14",
             "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
             "dailyViews": 47,
-            "sourceQuery": "인테리어 소품 추천 쇼츠",
+            "sourceQuery": "살림템 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UC5-dKkSpqGP2NAkjqC-77dw",
-            "sourceChannel": "유진이의 사부작 2yujin22",
+            "sourceChannelId": "UCICOQJoBAGYhUh9FRg0VNEw",
+            "sourceChannel": "살림넬라 Nella",
             "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
           },
           {
             "rejected": true,
-            "id": "CLyILplMI4M",
-            "title": "덕후의 크리스마스 트리 꾸미기 #크리스마스트리 #크리스마스트리만들기 #크리스마스인테리어",
-            "ch": "유진이의 사부작 2yujin22",
-            "views": 1454,
-            "up": "2026-11-11",
-            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
-            "dailyViews": 34,
-            "sourceQuery": "인테리어 소품 추천 쇼츠",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UC5-dKkSpqGP2NAkjqC-77dw",
-            "sourceChannel": "유진이의 사부작 2yujin22",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
-            "id": "qGmqWY3Pwaw",
-            "title": "일상을 영화관으로 바꾸는 미니빔🎬 #아이카 #에이뷰Q7 #미니빔 #빔프로젝터 #홈시네마 #캠핑용품 #쿠팡추천 #핫템숏템 #IT #테크 #Technology #Shorts",
-            "ch": "아이카",
-            "views": 10,
-            "up": "2026-12-22",
-            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
-            "dailyViews": 5,
-            "sourceQuery": "인테리어 소품 추천 쇼츠",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCGD1EpOAnHfHnp1FrKSJHIw",
-            "sourceChannel": "아이카",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
-            "id": "OH15B0um6uw",
-            "title": "룸미러 하나로 내 차가 스마트해진다?! 🚗 #아이카S10 #스마트룸미러 #카플레이 #블랙박스 #차량용품 #쿠팡추천 #핫템숏템 #IT #테크 #Technology #Shorts",
-            "ch": "아이카",
-            "views": 307,
-            "up": "2026-12-10",
-            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
-            "dailyViews": 22,
-            "sourceQuery": "인테리어 소품 추천 쇼츠",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCGD1EpOAnHfHnp1FrKSJHIw",
-            "sourceChannel": "아이카",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
-            "id": "pG3GAxhAEaw",
-            "title": "운동 영상이 이렇게 찍힌다고요?! ⚽ #아이카 #A39PRO #바디캠 #액션캠 #풋살 #축구 #쿠팡추천 #핫템숏템 #IT #테크 #Technology #Shorts",
-            "ch": "아이카",
-            "views": 218,
-            "up": "2026-12-07",
-            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
-            "dailyViews": 13,
-            "sourceQuery": "인테리어 소품 추천 쇼츠",
-            "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCGD1EpOAnHfHnp1FrKSJHIw",
-            "sourceChannel": "아이카",
-            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
-          },
-          {
-            "rejected": true,
-            "id": "6UN5-J3NTSw",
-            "title": "우유 아이스크림 향 목욕템🥛🍦 겨울 바디워시 추천 | 노크 휘핑 밀크워시 서울바닐라",
-            "ch": "드리밍룸룸 dreaming roomroom",
-            "views": 454,
+            "id": "QPSjoqNgiGU",
+            "title": "이름 몰라도, 영상만 넣으면 쿠팡 제품 찾아줌",
+            "ch": "튜브렌즈TubeLens",
+            "views": 912,
             "up": "2026-11-30",
             "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
-            "dailyViews": 19,
+            "dailyViews": 36,
+            "sourceQuery": "한국 쇼츠 쇼핑 추천",
+            "metricSource": "youtube-rss-feed",
+            "sourceChannelId": "UCZkWtvxRTnmY_4Vqdb19v0Q",
+            "sourceChannel": "튜브렌즈TubeLens",
+            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+          },
+          {
+            "rejected": true,
+            "id": "2m1r5DUeeuo",
+            "title": "새해 집 단장·이사·고정비 줄이는 생활 꿀팁 5가지 (커튼·이사·인터넷·조명·보관)",
+            "ch": "한입꿀팁",
+            "views": 27,
+            "up": "2026-12-21",
+            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
+            "dailyViews": 7,
+            "sourceQuery": "살림템 추천 쇼츠",
+            "metricSource": "https://yt.chocolatemoo53.com",
+            "sourceChannelId": "UCa7XJh5_3cjMA8O4aE_DgEQ",
+            "sourceChannel": "한입꿀팁",
+            "evidence": "youtube-search-channel-rss-public-metadata"
+          },
+          {
+            "rejected": true,
+            "id": "GoqO9GrnNGw",
+            "title": "노래 가사가 좋아서 #추천 #쇼츠 #shorts #노래 #music",
+            "ch": "김똥뺌",
+            "views": 1268,
+            "up": "2026-12-03",
+            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
+            "dailyViews": 58,
+            "sourceQuery": "먹거리 추천 쇼츠",
+            "metricSource": "youtube-rss-feed",
+            "sourceChannelId": "UCcolydb_lTaxieVVGqc5yEg",
+            "sourceChannel": "김똥뺌",
+            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+          },
+          {
+            "rejected": true,
+            "id": "yx0EGi0qSHg",
+            "title": "노래 가사가 좋아서 #추천 #쇼츠 #shorts #노래 #music",
+            "ch": "김똥뺌",
+            "views": 2144,
+            "up": "2026-11-29",
+            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
+            "dailyViews": 82,
+            "sourceQuery": "먹거리 추천 쇼츠",
+            "metricSource": "youtube-rss-feed",
+            "sourceChannelId": "UCcolydb_lTaxieVVGqc5yEg",
+            "sourceChannel": "김똥뺌",
+            "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+          },
+          {
+            "rejected": true,
+            "id": "9zqyn9H4OoI",
+            "title": "491번 에페이오스 레인포레스트 집에서 핸드드립 커피 내릴 때 디자인부터 1도 단위 온도 조절까지 완벽한 제품입니다 #소문난홈 #에페이오스 #핸드드립전기포트 #홈카페 #드립포트추천",
+            "ch": "소문난홈",
+            "views": 16,
+            "up": "2026-12-10",
+            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-views<1000,fresh-daily<300",
+            "dailyViews": 1,
+            "sourceQuery": "살림템 추천 쇼츠",
+            "metricSource": "https://yt.chocolatemoo53.com",
+            "sourceChannelId": "UCXp1RmvMYbzH1j1pn8HfMZw",
+            "sourceChannel": "소문난홈",
+            "evidence": "youtube-search-channel-rss-public-metadata"
+          },
+          {
+            "rejected": true,
+            "id": "qX0ez0At8Ms",
+            "title": "☕️예쁜 홈카페 필수템! 커피 드리퍼 추천!",
+            "ch": "임쁨임",
+            "views": 489,
+            "up": "2026-12-23",
+            "reason": "views<30000,daily<10000;fresh-views<1000,fresh-daily<300",
+            "dailyViews": 245,
             "sourceQuery": "인테리어 소품 추천 쇼츠",
             "metricSource": "youtube-rss-feed",
-            "sourceChannelId": "UCFk-dxBwf6wmlg7Kx54GB9w",
-            "sourceChannel": "드리밍룸룸 dreaming roomroom",
+            "sourceChannelId": "UCSMXHb6eaO1kuURCBAzRO0g",
+            "sourceChannel": "임쁨임",
             "evidence": "youtube-search-channel-rss-upload-date-rss-view-count-shorts-url"
+          },
+          {
+            "rejected": true,
+            "id": "7z9RokZhQeU",
+            "title": "너도 기분 드럽지 비제이들아 나한테 무시 당하니까 알고 있는데 안주니까 그게 기분 더 더럽거든 ㅋㅋㅋ #추천 #토크 #행복 #명언 #소통",
+            "ch": "김똥뺌",
+            "views": 1301,
+            "up": "2026-11-26",
+            "reason": "views<30000,daily<10000;fresh-old>10d,fresh-daily<300",
+            "dailyViews": 45,
+            "sourceQuery": "먹거리 추천 쇼츠",
+            "metricSource": "https://yt.chocolatemoo53.com",
+            "sourceChannelId": "UCcolydb_lTaxieVVGqc5yEg",
+            "sourceChannel": "김똥뺌",
+            "evidence": "youtube-search-channel-rss-public-metadata"
           }
         ]
       }
@@ -1442,7 +1307,7 @@
         },
         {
           "acct": "vintage_aldo",
-          "found": 7
+          "found": 6
         },
         {
           "acct": "ohmy_it_tem",
@@ -1728,6 +1593,12 @@
         },
         {
           "acct": "vintage_aldo",
+          "id": "DhUg9PKDtRK",
+          "link": "https://www.threads.com/@vintage_aldo/post/DhUg9PKDtRK",
+          "reason": "public-page-without-views"
+        },
+        {
+          "acct": "vintage_aldo",
           "id": "DhISVAto_SG",
           "link": "https://www.threads.com/@vintage_aldo/post/DhISVAto_SG",
           "reason": "public-page-without-views"
@@ -1742,18 +1613,6 @@
           "acct": "vintage_aldo",
           "id": "DhE8rXUDqv0",
           "link": "https://www.threads.com/@vintage_aldo/post/DhE8rXUDqv0",
-          "reason": "public-page-without-views"
-        },
-        {
-          "acct": "vintage_aldo",
-          "id": "DhE0DtfjiD6",
-          "link": "https://www.threads.com/@vintage_aldo/post/DhE0DtfjiD6",
-          "reason": "public-page-without-views"
-        },
-        {
-          "acct": "vintage_aldo",
-          "id": "DhFEEWajv_3",
-          "link": "https://www.threads.com/@vintage_aldo/post/DhFEEWajv_3",
           "reason": "public-page-without-views"
         },
         {
@@ -1830,16 +1689,16 @@
         "reason": "missing THREADS_DATA_API_KEY or endpoint"
       }
     },
-    "finishedAt": "2026-12-23T22:53:06.853Z",
+    "finishedAt": "2026-12-24T22:48:53.229Z",
     "added": {
-      "youtube": 21,
+      "youtube": 13,
       "instagram": 0,
       "threads": 0
     },
     "metricSnapshots": {
-      "sampledAt": "2026-12-23T22:53:06.497Z",
+      "sampledAt": "2026-12-24T22:48:52.571Z",
       "tracked": {
-        "youtube": 2244,
+        "youtube": 2246,
         "instagram": 1317,
         "threads": 215
       },
@@ -1849,9 +1708,9 @@
         "threads": 0
       }
     },
-    "version": "2026-12-23T22:53:06.854Z:d89caa8a483e",
+    "version": "2026-12-24T22:48:53.229Z:2e4cecb76278",
     "after": {
-      "youtube": 2244,
+      "youtube": 2246,
       "threads": 215,
       "instagram": 1317
     }
