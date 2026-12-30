@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:30:50.205Z",
+  "generatedAt": "2026-12-30T23:34:19.598Z",
   "note": "Instagram/Threads public no-login candidates without reliable engagement metrics. Not merged into ranking data.",
   "instagram": [],
   "threads": [
@@ -36,6 +36,30 @@
     },
     {
       "acct": "orion_on82",
+      "id": "DhkXbXjESEF",
+      "link": "https://www.threads.com/@orion_on82/post/DhkXbXjESEF",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
+      "id": "DhkXf03EZzb",
+      "link": "https://www.threads.com/@orion_on82/post/DhkXf03EZzb",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
+      "id": "Dhjm8YLEang",
+      "link": "https://www.threads.com/@orion_on82/post/Dhjm8YLEang",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
+      "id": "DhjnCe-Ed2V",
+      "link": "https://www.threads.com/@orion_on82/post/DhjnCe-Ed2V",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "orion_on82",
       "id": "DhZhgPeES1x",
       "link": "https://www.threads.com/@orion_on82/post/DhZhgPeES1x",
       "reason": "public-page-without-views"
@@ -56,30 +80,6 @@
       "acct": "orion_on82",
       "id": "DhQURxqkc9R",
       "link": "https://www.threads.com/@orion_on82/post/DhQURxqkc9R",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "DhPuTO1kWz0",
-      "link": "https://www.threads.com/@orion_on82/post/DhPuTO1kWz0",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "DhPuWzFEXTH",
-      "link": "https://www.threads.com/@orion_on82/post/DhPuWzFEXTH",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "DhNKnIWEdrV",
-      "link": "https://www.threads.com/@orion_on82/post/DhNKnIWEdrV",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "orion_on82",
-      "id": "DhNKsUCEbpW",
-      "link": "https://www.threads.com/@orion_on82/post/DhNKsUCEbpW",
       "reason": "public-page-without-views"
     },
     {
@@ -270,6 +270,18 @@
     },
     {
       "acct": "vintage_aldo",
+      "id": "DhjYSKmDnoX",
+      "link": "https://www.threads.com/@vintage_aldo/post/DhjYSKmDnoX",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "vintage_aldo",
+      "id": "Dhja0Zkjnae",
+      "link": "https://www.threads.com/@vintage_aldo/post/Dhja0Zkjnae",
+      "reason": "public-page-without-views"
+    },
+    {
+      "acct": "vintage_aldo",
       "id": "Dhah8faDvaR",
       "link": "https://www.threads.com/@vintage_aldo/post/Dhah8faDvaR",
       "reason": "public-page-without-views"
@@ -278,12 +290,6 @@
       "acct": "vintage_aldo",
       "id": "DhUg9PKDtRK",
       "link": "https://www.threads.com/@vintage_aldo/post/DhUg9PKDtRK",
-      "reason": "public-page-without-views"
-    },
-    {
-      "acct": "vintage_aldo",
-      "id": "DhISVAto_SG",
-      "link": "https://www.threads.com/@vintage_aldo/post/DhISVAto_SG",
       "reason": "public-page-without-views"
     },
     {
